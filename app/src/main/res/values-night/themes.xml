@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.OnePercentBetter" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Customize your dark theme here. -->
+    </style>
+
+    <style name="Theme.OnePercentBetter" parent="Base.Theme.OnePercentBetter" />
+
+</resources>
